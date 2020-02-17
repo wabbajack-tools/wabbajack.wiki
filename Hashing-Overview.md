@@ -5,10 +5,10 @@ Wabbajack uses a programming concept known as "content hashing". File hashing is
 A non-goal for the Wabbajack hashing routines is for them to be "secure". A secure hash algorithm goes to great lengths to make sure that a given code cannot be "decoded" into the original string. These secure (or cryptographic) hash codes are often used to store passwords in databases. With a secure hash, the hash of a password can be stored in a database, and if the database is compromised no harm is done as the user's password cannot be determined by the hash. Unfortunately these cryptographic hash routines are often orders of magnitude slower than non-cryptographic hash. 
 
 Several hash codes that you may see in the modding community are:
-`CRC` - Not really a hash code, but acts like one. It is only really useful for basic file consistency checks. It's often 32 bytes in length and has a very high hash collision chance (it's easy to make two hashes collide)
-`MD5` - A cryptographic hash, but not a very secure one. MD5 is used for historical reasons, but modern computers can brute-force a MD5 in about 30 minutes. MD5 also has some flaws that cause it to collide a lot, making it much less secure
-`SHA1` - A slightly better cryptographic hash, has been brute-forced in about 45 minutes
-`SHA256` - Takes a super computer to brute force, and it doesn't collide. However, the time required to calculate a `SHA256` of a large file makes it less than optimal for Wabbajack
+* `CRC` - Not really a hash code, but acts like one. It is only really useful for basic file consistency checks. It's often 32 bytes in length and has a very high hash collision chance (it's easy to make two hashes collide)
+* `MD5` - A cryptographic hash, but not a very secure one. MD5 is used for historical reasons, but modern computers can brute-force a MD5 in about 30 minutes. MD5 also has some flaws that cause it to collide a lot, making it much less secure
+* `SHA1` - A slightly better cryptographic hash, has been brute-forced in about 45 minutes
+* `SHA256` - Takes a super computer to brute force, and it doesn't collide. However, the time required to calculate a `SHA256` of a large file makes it less than optimal for Wabbajack
 
 As you can see, the best hashes mentioned above tend to be slow, and cryptographic (a feature Wabbajack doesn't require). Thankfully a few years back a developer by the name of Yann Collet (https://github.com/Cyan4973) realized that someone needed to make a hash algorithm that didn't collide, and was fast enough to be used to hash large multi-GB files (like videos), and so he made xxHash, and later xxHash64. xxHash64 has a very low hash collision rate, is not cryptographic, and runs almost at the speed of a computer's memory, and in our case that means the hashing rate is limited by the speed of the disk storage. 
 
