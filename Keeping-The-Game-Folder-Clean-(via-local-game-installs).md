@@ -5,7 +5,7 @@ The general idea is to build a WJ modlist that stores the game files inside the 
 1) Build a WJ list as normal
 2) Create a folder in the MO2 base folder, let's call it `Stock Game`, so users don't think these are `Game Folder Files`
 3) Copy in all the game files from your `Skyrim Special Edition` folder
-4) Remap MO2 files, open `Mod Organizer.ini` and change `GamePath=` to `c:\\Path\\To\\MO2\\Stock\\Game`
+4) Remap MO2 files, open `Mod Organizer.ini` and change `GamePath=` to `c:\\Path\\To\\MO2\\Stock Game`
 5) Open MO2 and edit the custom executable paths for SKSE/Launcher/Skyrim to the new path inside the MO2 folder
 
 # Optimization
