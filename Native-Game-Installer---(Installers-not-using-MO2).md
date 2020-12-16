@@ -14,7 +14,7 @@ In the root of the modlist folder, create a file called "native_compiler_setting
     ["IgnoreStartsWith", "downloads"],
     ["IncludeConfigs"],
     ["IncludeDirectMatches"],
-    ["IncludePathces"]  
+    ["IncludePatches"]  
   ]
 }
 ```
