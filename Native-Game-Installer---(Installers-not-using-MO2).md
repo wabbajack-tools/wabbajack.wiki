@@ -8,14 +8,18 @@ In the root of the modlist folder, create a file called "native_compiler_setting
 
 ```json
 {
-  "CompilingGame": "MechWarrior5Mercenaries",
-  "ModListName": "MW5Test",
-  "CompilationSteps": [
-    ["IgnoreStartsWith", "downloads"],
-    ["IncludeConfigs"],
-    ["IncludeDirectMatches"],
-    ["IncludePatches"]  
+ "ModListName": "MechWarrior5Mercenaries",
+ "CompilingGame": "MW5Test",
+ "CompilationSteps": [
+   ["IgnoreStartsWith", "downloads"],
+   ["IgnoreTaggedFolders"],
+   ["IncludeConfigs"],
+   ["IncludeDirectMatches"],
+   ["IncludePatches"],
+   ["IncludeTaggedFolders"],
+   ["IncludeUnmatchedFilesInTaggedFolders"] 
   ]
+
 }
 ```
 
