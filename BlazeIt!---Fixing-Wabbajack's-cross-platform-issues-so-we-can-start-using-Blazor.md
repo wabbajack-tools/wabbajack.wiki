@@ -5,6 +5,9 @@ Wabbajack has a code problem, mainly that most of the libraries require `net5.0-
     * Make this library cross platform via enabling/disabling IO routines depending on the compile target
     * Most basic version should be able to do path manipulation but no IO (no OpenFile, ReadFile, etc.)
     * Should support both Linux and Windows formats
+    * Ditch `AlphaFS`?
+    * Use a segmented path, so we can easily translate from one path format to another
+    * What's the cannonical storage format? `\` or `/`?
 * Refactor out hashing, and HashRelativePath into their own library - `Wabbajack.Hashing`
     * Disable IO code on non-IO platforms, leverage `Wabbajack.Paths` for all IO
     * Should support xxHash64, all the SHAs and CRCs
@@ -14,3 +17,5 @@ Wabbajack has a code problem, mainly that most of the libraries require `net5.0-
     * Data emitted by this library need not be readable by other apps/versions of WJ
 * Refactor out all DTOs - `Wabbajack.DTOs`
     * Must rely on .net5.0 be 100% cross platform
+* Move Compression.BSA to `Wabbajack.Compression.BSA`
+    * Remove WJ specific IO code
