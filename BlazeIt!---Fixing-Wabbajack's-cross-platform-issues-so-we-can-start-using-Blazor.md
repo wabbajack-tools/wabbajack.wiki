@@ -19,3 +19,4 @@ Wabbajack has a code problem, mainly that most of the libraries require `net5.0-
     * Must rely on .net5.0 be 100% cross platform
 * Move `Compression.BSA` to `Wabbajack.Compression.BSA`
     * Remove WJ specific IO code
+* Delete `Wabbajack.Common.CSP` - we don't need it
