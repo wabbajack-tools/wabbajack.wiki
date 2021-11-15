@@ -1,6 +1,12 @@
-# Using Wabbajack with lists that don't use MO2
+### Wabbajack 2.5.3.1 (Stable Version)
 
-## Setup the folder structure
+<a href="https://linkify.me/ppg8IIa"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/ppg8IIa">Wabbajack for Windows</a>
+
+<a href="https://github.com/wabbajack-tools/wabbajack/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/wabbajack-tools/wabbajack/releases">Wabbajack for Mac</a>
+
+<a href="https://github.com/wabbajack-tools/wabbajack/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/wabbajack-tools/wabbajack/releases">Wabbajack for Linux</a>
+
+
 Create a folder in which to create the list, and optionally create a `downloads` folder in side this modlist folder. Now add all the mods to this base folder and place the raw downloads from the nexus into the `downloads`.
 
 ## Create the compiler settings
