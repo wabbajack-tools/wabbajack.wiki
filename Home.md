@@ -18,7 +18,7 @@
 - [[08. Compilation]]
 - [[09. Post-Compilation]]
 
-### Wabbajack CDN & Gallery
+### Wabbajack CDN & Gallery Access
 
 - [[10. Getting CDN Access]]
 - [[11. Adding a Custom Repository to Wabbajack]]
